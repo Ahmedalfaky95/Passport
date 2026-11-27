@@ -68,4 +68,4 @@ lib/
 
 ## Tech
 
-Flutter · Dart 3 (null safety) · Material 3 · `http` · `shared_preferences`
+Flutter · Dart 3 · Material 3 · `http` · `shared_preferences`
